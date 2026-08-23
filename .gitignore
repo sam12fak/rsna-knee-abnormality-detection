@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch weights & checkpoints
+*.pt
+*.pth
+*.onnx
+*.bin
+checkpoints/
+
+# Data & large volume files
+data/
+*.dcm
+*.npz
+*.zip
+*.tar.gz
+
+# Submissions & outputs
+submission/*.csv
+submission/test_submission.csv
+
+# Environment & IDE
+.venv/
+env/
+venv/
+.idea/
+.vscode/
+.DS_Store
